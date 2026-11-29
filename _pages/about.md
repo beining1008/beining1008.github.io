@@ -314,6 +314,7 @@ I serve as a reviewer for the following prestigious journals:
 - High-Confidence Computing
 - ICT Express
 - Digital Communications and Networks
+- Chinese Journal of Electronics
 - International Journal of Communication Systems
 - IET Wireless Sensor Systems
 - Scientific Reports

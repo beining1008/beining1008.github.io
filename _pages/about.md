@@ -43,6 +43,8 @@ My work has appeared in IEEE TMM, IEEE/ACM ToN, IEEE TMC, IEEE COMST, IEEE TNSE,
 
 <div class="scroll-panel" markdown="1" style="max-height: 360px;">
 
+- **December 2026**: 🤖 Released **TierFlow**, our work on keeping the policy that every low-bit edge tier executes close to the learner for **self-improving AI agents** on heterogeneous edge-cloud hardware, as a <a href="https://arxiv.org/abs/2612.00510">preprint on arXiv</a>.
+- **December 2026**: 🤖 Released **Demurrage**, our work on pricing delay by policy drift to schedule the traffic of **self-improving agents** on a shared Wi-Fi access point, as a <a href="https://arxiv.org/abs/2612.00500">preprint on arXiv</a>.
 - **October 2026**: 📝 Two papers were accepted by **IEEE IPCCC 2026**.
 - **October 2026**: 🤖 Released **Component Routing**, our work on sending each component of a **self-improving GUI agent**'s experience to the weights or to the context, as a <a href="https://arxiv.org/abs/2610.01787">preprint on arXiv</a>.
 - **September 2026**: 🤖 Released **REBASE**, our work on keeping the device and cloud copies of **GUI-agent** experience coherent across app updates, as a <a href="https://arxiv.org/abs/2609.32130">preprint on arXiv</a>.
@@ -164,6 +166,24 @@ Zihao Ding, **Beining Wu**, Jun Huang. *IEEE International Conference on Distrib
 
 ### Edge AI Systems and On-Device Deployment
 
+<div class="paper-box"><div class="paper-box-image"><div><div class="badge">Preprint</div><a href="https://arxiv.org/abs/2612.00510"><img src="/images/pub_tierflow.png" alt="Three ways to deliver a learner's update to low-bit edge tiers, and the frozen quantization grid" width="100%" /></a></div></div>
+<div class="paper-box-text" markdown="1">
+
+<a href="https://arxiv.org/abs/2612.00510">Self-Improving AI Agents on Heterogeneous Edge-Cloud Hardware: Fundamentals, Framework, and Case Study</a>
+
+**Beining Wu**, Zihao Ding, Jun Huang. *arXiv preprint*, 2026.
+
+</div></div>
+
+<div class="paper-box"><div class="paper-box-image"><div><div class="badge">Preprint</div><a href="https://arxiv.org/abs/2612.00500"><img src="/images/pub_demurrage.png" alt="The learning loop of self-improving agents on a shared Wi-Fi access point" width="100%" /></a></div></div>
+<div class="paper-box-text" markdown="1">
+
+<a href="https://arxiv.org/abs/2612.00500">Policy-Drift-Aware Cognitive Scheduling of Self-Improving Agents for Shared Wi-Fi Networks</a>
+
+**Beining Wu**, Zihao Ding, Jun Huang. *arXiv preprint*, 2026.
+
+</div></div>
+
 <div class="paper-box"><div class="paper-box-image"><div><div class="badge">IEEE IoTJ</div><a href="https://ieeexplore.ieee.org/document/11659556"><img src="/images/pub_iotj.png" alt="Modality-aligned column-block federated learning across heterogeneous IoT edge devices" width="100%" /></a></div></div>
 <div class="paper-box-text" markdown="1">
 
@@ -253,6 +273,10 @@ The on-device numbers in these papers come from hardware I built and maintain: t
 - **Beining Wu**, Jun Huang, Qiang Duan. <a href="https://link.springer.com/chapter/10.1007/978-981-96-8725-1_2">"FedTD3: An Accelerated Learning Approach for UAV Trajectory Planning."</a> *International Conference on Wireless Artificial Intelligent Computing Systems and Applications (WASA)*, Tokyo, Japan, June 2025.
 
 ### Preprints
+
+- **Beining Wu**, Zihao Ding, Jun Huang. <a href="https://arxiv.org/abs/2612.00510">"Self-Improving AI Agents on Heterogeneous Edge-Cloud Hardware: Fundamentals, Framework, and Case Study."</a> *arXiv preprint arXiv:2612.00510*, 2026.
+
+- **Beining Wu**, Zihao Ding, Jun Huang. <a href="https://arxiv.org/abs/2612.00500">"Policy-Drift-Aware Cognitive Scheduling of Self-Improving Agents for Shared Wi-Fi Networks."</a> *arXiv preprint arXiv:2612.00500*, 2026.
 
 - **Beining Wu**, Zihao Ding, Jun Huang. <a href="https://arxiv.org/abs/2610.01787">"Not All Experience Belongs in the Weights: Component Routing for Self-Improving GUI Agents."</a> *arXiv preprint arXiv:2610.01787*, 2026.
 

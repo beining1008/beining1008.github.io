@@ -344,6 +344,7 @@ I serve as a reviewer for the following prestigious journals:
 - IEEE Open Journal of Intelligent Transportation Systems (OJITS)
 - IEEE Internet of Things Journal (IoTJ)
 - IEEE Network Magazine
+- IEEE Internet of Things Magazine
 - IEEE Access
 
 **Other Journals:**

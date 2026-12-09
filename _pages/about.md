@@ -354,9 +354,9 @@ I serve as a reviewer for the following prestigious journals:
 - Chinese Journal of Electronics
 - International Journal of Communication Systems
 - IET Wireless Sensor Systems
-- Scientific Reports
 - Connection Science
 - Journal of King Saud University Computer and Information Sciences
+- Scientific Reports
 
 ### Book Reviewer
 

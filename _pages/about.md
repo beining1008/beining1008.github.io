@@ -43,7 +43,7 @@ My work has appeared in IEEE INFOCOM, IEEE ICDCS, NeurIPS TTCL, IEEE TMM, IEEE/A
 
 <div class="scroll-panel" markdown="1" style="max-height: 360px;">
 
-- **December 2026**: 📝 Our paper "NETSTOP: Network-Aware Test-Time Scaling for LLM Reasoning at the Edge" was accepted by **IEEE INFOCOM 2027**.
+- **December 2026**: 📝 Our paper "NETSTOP: Network-Aware Test-Time Scaling for LLM Reasoning at the Edge" was accepted by **IEEE INFOCOM 2027** (acceptance rate: 16.75%).
 - **December 2026**: 🤖 Released **TierFlow**, our work on keeping the policy that every low-bit edge tier executes close to the learner for **self-improving AI agents** on heterogeneous edge-cloud hardware, as a <a href="https://arxiv.org/abs/2612.00510">preprint on arXiv</a>.
 - **December 2026**: 🤖 Released **Demurrage**, our work on pricing delay by policy drift to schedule the traffic of **self-improving agents** on a shared Wi-Fi access point, as a <a href="https://arxiv.org/abs/2612.00500">preprint on arXiv</a>.
 - **October 2026**: 📝 Two papers were accepted by **IEEE IPCCC 2026**.
@@ -268,7 +268,7 @@ The on-device numbers in these papers come from hardware I built and maintain: t
 
 ### Conference Papers
 
-- **Beining Wu**, Jun Huang. "NETSTOP: Network-Aware Test-Time Scaling for LLM Reasoning at the Edge." *IEEE International Conference on Computer Communications (INFOCOM)*, 2027.
+- **Beining Wu**, Jun Huang. "NETSTOP: Network-Aware Test-Time Scaling for LLM Reasoning at the Edge." *IEEE International Conference on Computer Communications (INFOCOM)*, 2027. (Acceptance rate: 16.75%)
 
 - **Beining Wu**, Zihao Ding, Jun Huang, Yanxiao Zhao. <a href="https://arxiv.org/abs/2606.25115">"Forget to Improve: On-Device LLM-Agent Continual Learning via Budget-Curated Memory."</a> *IEEE International Performance, Computing, and Communications Conference (IPCCC)*, 2026.
 

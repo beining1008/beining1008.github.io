@@ -43,7 +43,7 @@ My work has appeared in IEEE INFOCOM, IEEE ICDCS, NeurIPS TTCL, IEEE TMM, IEEE/A
 
 <div class="scroll-panel" markdown="1" style="max-height: 360px;">
 
-- **December 2026**: 📝 Our paper "NETSTOP: Network-Aware Test-Time Scaling for LLM Reasoning at the Edge" was accepted by **IEEE INFOCOM 2027** (acceptance rate: 16.75%).
+- **December 2026**: 📝 Our paper "NETSTOP: Network-Aware Test-Time Scaling for LLM Reasoning at the Edge" was accepted by **IEEE INFOCOM 2027** (acceptance rate: 16.75%; <a href="https://arxiv.org/abs/2612.14117">arXiv</a>).
 - **December 2026**: 🤖 Released **TierFlow**, our work on keeping the policy that every low-bit edge tier executes close to the learner for **self-improving AI agents** on heterogeneous edge-cloud hardware, as a <a href="https://arxiv.org/abs/2612.00510">preprint on arXiv</a>.
 - **December 2026**: 🤖 Released **Demurrage**, our work on pricing delay by policy drift to schedule the traffic of **self-improving agents** on a shared Wi-Fi access point, as a <a href="https://arxiv.org/abs/2612.00500">preprint on arXiv</a>.
 - **October 2026**: 📝 Two papers were accepted by **IEEE IPCCC 2026**.
@@ -167,12 +167,12 @@ Zihao Ding, **Beining Wu**, Jun Huang. *IEEE International Conference on Distrib
 
 ### Edge AI Systems and On-Device Deployment
 
-<div class="paper-box"><div class="paper-box-image"><div><div class="badge">INFOCOM 2027</div><img src="/images/pub_netstop.png" alt="NETSTOP overview: offline threshold calibration, a per-token two-threshold decision on the edge, and pricing of the shared link at the coordinator" width="100%" /></div></div>
+<div class="paper-box"><div class="paper-box-image"><div><div class="badge">INFOCOM 2027</div><a href="https://arxiv.org/abs/2612.14117"><img src="/images/pub_netstop.png" alt="NETSTOP overview: offline threshold calibration, a per-token two-threshold decision on the edge, and pricing of the shared link at the coordinator" width="100%" /></a></div></div>
 <div class="paper-box-text" markdown="1">
 
-NETSTOP: Network-Aware Test-Time Scaling for LLM Reasoning at the Edge
+<a href="https://arxiv.org/abs/2612.14117">NETSTOP: Network-Aware Test-Time Scaling for LLM Reasoning at the Edge</a>
 
-**Beining Wu**, Jun Huang. *IEEE International Conference on Computer Communications (INFOCOM)*, 2027.
+**Beining Wu**, Jun Huang, Liang Dong. *IEEE International Conference on Computer Communications (INFOCOM)*, 2027.
 
 </div></div>
 
@@ -268,7 +268,7 @@ The on-device numbers in these papers come from hardware I built and maintain: t
 
 ### Conference Papers
 
-- **Beining Wu**, Jun Huang. "NETSTOP: Network-Aware Test-Time Scaling for LLM Reasoning at the Edge." *IEEE International Conference on Computer Communications (INFOCOM)*, 2027. (Acceptance rate: 16.75%)
+- **Beining Wu**, Jun Huang, Liang Dong. <a href="https://arxiv.org/abs/2612.14117">"NETSTOP: Network-Aware Test-Time Scaling for LLM Reasoning at the Edge."</a> *IEEE International Conference on Computer Communications (INFOCOM)*, 2027. (Acceptance rate: 16.75%)
 
 - **Beining Wu**, Zihao Ding, Jun Huang, Yanxiao Zhao. <a href="https://arxiv.org/abs/2606.25115">"Forget to Improve: On-Device LLM-Agent Continual Learning via Budget-Curated Memory."</a> *IEEE International Performance, Computing, and Communications Conference (IPCCC)*, 2026.
 

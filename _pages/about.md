@@ -111,24 +111,6 @@ My work has appeared in ICLR, IEEE INFOCOM, IEEE ICDCS, NeurIPS TTCL, IEEE TMM, 
 
 </div></div>
 
-<div class="paper-box"><div class="paper-box-image"><div><div class="badge">Preprint</div><a href="https://arxiv.org/abs/2609.32130"><img src="/images/pub_rebase.png" alt="REBASE device-side verification with cloud-side replay and evidence-driven repair across app updates" width="100%" /></a></div></div>
-<div class="paper-box-text" markdown="1">
-
-<a href="https://arxiv.org/abs/2609.32130">REBASE: Device-Cloud Experience Coherence for GUI Agents Across App Updates</a>
-
-**Beining Wu**, Jun Huang, Yanxiao Zhao. *arXiv preprint*, 2026.
-
-</div></div>
-
-<div class="paper-box"><div class="paper-box-image"><div><div class="badge">Preprint</div><a href="https://arxiv.org/abs/2608.00303"><img src="/images/pub_crystalmem.png" alt="CrystalMem elastic stage loop" width="100%" /></a></div></div>
-<div class="paper-box-text" markdown="1">
-
-<a href="https://arxiv.org/abs/2608.00303">CrystalMem: Elastic Memory for Self-Evolving LLM Agents via Knowledge Crystallization</a>
-
-**Beining Wu**, Jun Huang. *arXiv preprint*, 2026.
-
-</div></div>
-
 <div class="paper-box"><div class="paper-box-image"><div><div class="badge">IPCCC 2026</div><a href="https://arxiv.org/abs/2606.25115"><img src="/images/pub_curator.png" alt="Budget-curated experience memory governing keep, share, and trust" width="100%" /></a></div></div>
 <div class="paper-box-text" markdown="1">
 
@@ -140,21 +122,21 @@ My work has appeared in ICLR, IEEE INFOCOM, IEEE ICDCS, NeurIPS TTCL, IEEE TMM, 
 
 ### Verified Deletion and Privacy-Preserving Learning
 
-<div class="paper-box"><div class="paper-box-image"><div><div class="badge">ICDCS 2026</div><a href="https://ieeexplore.ieee.org/document/11619012"><img src="/images/pub_alphaomega.png" alt="Lifecycle-aware forgetting defense in federated continual learning" width="100%" /></a></div></div>
+<div class="paper-box"><div class="paper-box-image"><div><div class="badge">ICLR 2027</div><a href="https://arxiv.org/abs/2605.00733"><img src="/images/pub_ease.png" alt="EASE overview: bilateral displacement of the visual and language branches, separation of forget-exclusive directions from retain support, and projection-based forget lock across clients" width="100%" /></a></div></div>
 <div class="paper-box-text" markdown="1">
 
-<a href="https://ieeexplore.ieee.org/document/11619012">From Alpha to Omega: Lifecycle-Aware Forgetting Defense in Federated Continual Learning for Planetary Exploration</a>
+<a href="https://arxiv.org/abs/2605.00733">EASE: Federated Multimodal Unlearning via Entanglement-Aware Anchor Closure</a>
 
-**Beining Wu**, Jun Huang, Yanxiao Zhao. *IEEE International Conference on Distributed Computing Systems (ICDCS)*, 2026.
+Zihao Ding, **Beining Wu**, Jun Huang. *International Conference on Learning Representations (ICLR)*, 2027.
 
 </div></div>
 
-<div class="paper-box"><div class="paper-box-image"><div><div class="badge">ICDCS 2026</div><a href="https://ieeexplore.ieee.org/document/11619120"><img src="/images/pub_scale.png" alt="Federated unlearning at the mobile edge" width="100%" /></a></div></div>
+<div class="paper-box"><div class="paper-box-image"><div><div class="badge">IEEE TMC 2026</div><a href="https://arxiv.org/abs/2604.20745"><img src="/images/pub_tmc_fcl.png" alt="Lifecycle-aware federated continual learning: layer-wise generators on each rover and a server-side meta-trained recovery module" width="100%" /></a></div></div>
 <div class="paper-box-text" markdown="1">
 
-<a href="https://ieeexplore.ieee.org/document/11619120">SCALE: Sensitivity-Aware Federated Unlearning with Information Freshness Optimization for Mobile Edge Computing</a>
+<a href="https://arxiv.org/abs/2604.20745">Lifecycle-Aware Federated Continual Learning in Mobile Autonomous Systems</a>
 
-Zihao Ding, **Beining Wu**, Jun Huang. *IEEE International Conference on Distributed Computing Systems (ICDCS)*, 2026.
+**Beining Wu**, Jun Huang. *IEEE Transactions on Mobile Computing*, 2026.
 
 </div></div>
 
@@ -178,30 +160,12 @@ Zihao Ding, **Beining Wu**, Jun Huang. *IEEE International Conference on Distrib
 
 </div></div>
 
-<div class="paper-box"><div class="paper-box-image"><div><div class="badge">Preprint</div><a href="https://arxiv.org/abs/2612.00510"><img src="/images/pub_tierflow.png" alt="Three ways to deliver a learner's update to low-bit edge tiers, and the frozen quantization grid" width="100%" /></a></div></div>
+<div class="paper-box"><div class="paper-box-image"><div><div class="badge">IEEE Network 2026</div><a href="https://arxiv.org/abs/2612.00510"><img src="/images/pub_tierflow.png" alt="Three ways to deliver a learner's update to low-bit edge tiers, and the frozen quantization grid" width="100%" /></a></div></div>
 <div class="paper-box-text" markdown="1">
 
 <a href="https://arxiv.org/abs/2612.00510">Self-Improving AI Agents on Heterogeneous Edge-Cloud Hardware: Fundamentals, Framework, and Case Study</a>
 
-**Beining Wu**, Zihao Ding, Jun Huang. *arXiv preprint*, 2026.
-
-</div></div>
-
-<div class="paper-box"><div class="paper-box-image"><div><div class="badge">Preprint</div><a href="https://arxiv.org/abs/2612.00500"><img src="/images/pub_demurrage.png" alt="The learning loop of self-improving agents on a shared Wi-Fi access point" width="100%" /></a></div></div>
-<div class="paper-box-text" markdown="1">
-
-<a href="https://arxiv.org/abs/2612.00500">Policy-Drift-Aware Cognitive Scheduling of Self-Improving Agents for Shared Wi-Fi Networks</a>
-
-**Beining Wu**, Zihao Ding, Jun Huang. *arXiv preprint*, 2026.
-
-</div></div>
-
-<div class="paper-box"><div class="paper-box-image"><div><div class="badge">IEEE IoTJ</div><a href="https://ieeexplore.ieee.org/document/11659556"><img src="/images/pub_iotj.png" alt="Modality-aligned column-block federated learning across heterogeneous IoT edge devices" width="100%" /></a></div></div>
-<div class="paper-box-text" markdown="1">
-
-<a href="https://ieeexplore.ieee.org/document/11659556">RELIEF: Turning Missing Modalities into Training Acceleration for Federated Learning on Heterogeneous IoT Edge</a>
-
-**Beining Wu**, Zihao Ding, Jun Huang. *IEEE Internet of Things Journal*, 2026.
+**Beining Wu**, Zihao Ding, Jun Huang. *IEEE Network*, 2026.
 
 </div></div>
 
@@ -252,6 +216,10 @@ The on-device numbers in these papers come from hardware I built and maintain: t
 
 - **Beining Wu**, Zihao Ding, Jun Huang. <a href="https://ieeexplore.ieee.org/document/11702500">"Exposing and Resolving Spurious Isolation in Federated Multimodal Continual Learning."</a> *IEEE Transactions on Multimedia*, 2026. DOI: 10.1109/TMM.2026.3736516.
 
+- **Beining Wu**, Jun Huang. <a href="https://arxiv.org/abs/2604.20745">"Lifecycle-Aware Federated Continual Learning in Mobile Autonomous Systems."</a> *IEEE Transactions on Mobile Computing*, 2026.
+
+- **Beining Wu**, Zihao Ding, Jun Huang. <a href="https://arxiv.org/abs/2612.00510">"Self-Improving AI Agents on Heterogeneous Edge-Cloud Hardware: Fundamentals, Framework, and Case Study."</a> *IEEE Network*, 2026.
+
 - **Beining Wu**, Zihao Ding, Jun Huang. <a href="https://ieeexplore.ieee.org/document/11659556">"RELIEF: Turning Missing Modalities into Training Acceleration for Federated Learning on Heterogeneous IoT Edge."</a> *IEEE Internet of Things Journal*, 2026. DOI: 10.1109/JIOT.2026.3725593.
 
 - **Beining Wu**, Jun Huang, Qiang Duan. <a href="https://ieeexplore.ieee.org/document/10980319">"Real-time Intelligent Healthcare Enabled by Federated Digital Twins with AoI Optimization."</a> *IEEE Network*, 2025. DOI: 10.1109/MNET.2025.3565977.
@@ -290,8 +258,6 @@ The on-device numbers in these papers come from hardware I built and maintain: t
 
 ### Preprints
 
-- **Beining Wu**, Zihao Ding, Jun Huang. <a href="https://arxiv.org/abs/2612.00510">"Self-Improving AI Agents on Heterogeneous Edge-Cloud Hardware: Fundamentals, Framework, and Case Study."</a> *arXiv preprint arXiv:2612.00510*, 2026.
-
 - **Beining Wu**, Zihao Ding, Jun Huang. <a href="https://arxiv.org/abs/2612.00500">"Policy-Drift-Aware Cognitive Scheduling of Self-Improving Agents for Shared Wi-Fi Networks."</a> *arXiv preprint arXiv:2612.00500*, 2026.
 
 - **Beining Wu**, Zihao Ding, Jun Huang. <a href="https://arxiv.org/abs/2610.01787">"Not All Experience Belongs in the Weights: Component Routing for Self-Improving GUI Agents."</a> *arXiv preprint arXiv:2610.01787*, 2026.
@@ -301,8 +267,6 @@ The on-device numbers in these papers come from hardware I built and maintain: t
 - **Beining Wu**, Jun Huang. <a href="https://arxiv.org/abs/2608.00303">"CrystalMem: Elastic Memory for Self-Evolving LLM Agents via Knowledge Crystallization."</a> *arXiv preprint arXiv:2608.00303*, 2026.
 
 - Zihao Ding, **Beining Wu**, Jun Huang, Shiwen Mao. <a href="https://arxiv.org/abs/2604.26105">"Application-Aware Twin-in-the-Loop Planning for Federated Split Learning over Wireless Edge Networks."</a> *arXiv preprint arXiv:2604.26105*, 2026.
-
-- **Beining Wu**, Jun Huang. <a href="https://arxiv.org/abs/2604.20745">"Lifecycle-Aware Federated Continual Learning in Mobile Autonomous Systems."</a> *arXiv preprint arXiv:2604.20745*, 2026.
 
 </div>
 

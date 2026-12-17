@@ -160,12 +160,12 @@ Zihao Ding, **Beining Wu**, Jun Huang. *International Conference on Learning Rep
 
 </div></div>
 
-<div class="paper-box"><div class="paper-box-image"><div><div class="badge">IEEE Network 2026</div><a href="https://arxiv.org/abs/2612.00510"><img src="/images/pub_tierflow.png" alt="Three ways to deliver a learner's update to low-bit edge tiers, and the frozen quantization grid" width="100%" /></a></div></div>
+<div class="paper-box"><div class="paper-box-image"><div><div class="badge">Preprint</div><a href="https://arxiv.org/abs/2612.00510"><img src="/images/pub_tierflow.png" alt="Three ways to deliver a learner's update to low-bit edge tiers, and the frozen quantization grid" width="100%" /></a></div></div>
 <div class="paper-box-text" markdown="1">
 
 <a href="https://arxiv.org/abs/2612.00510">Self-Improving AI Agents on Heterogeneous Edge-Cloud Hardware: Fundamentals, Framework, and Case Study</a>
 
-**Beining Wu**, Zihao Ding, Jun Huang. *IEEE Network*, 2026.
+**Beining Wu**, Zihao Ding, Jun Huang. *arXiv preprint*, 2026.
 
 </div></div>
 
@@ -218,8 +218,6 @@ The on-device numbers in these papers come from hardware I built and maintain: t
 
 - **Beining Wu**, Jun Huang. <a href="https://arxiv.org/abs/2604.20745">"Lifecycle-Aware Federated Continual Learning in Mobile Autonomous Systems."</a> *IEEE Transactions on Mobile Computing*, 2026.
 
-- **Beining Wu**, Zihao Ding, Jun Huang. <a href="https://arxiv.org/abs/2612.00510">"Self-Improving AI Agents on Heterogeneous Edge-Cloud Hardware: Fundamentals, Framework, and Case Study."</a> *IEEE Network*, 2026.
-
 - **Beining Wu**, Zihao Ding, Jun Huang. <a href="https://ieeexplore.ieee.org/document/11659556">"RELIEF: Turning Missing Modalities into Training Acceleration for Federated Learning on Heterogeneous IoT Edge."</a> *IEEE Internet of Things Journal*, 2026. DOI: 10.1109/JIOT.2026.3725593.
 
 - **Beining Wu**, Jun Huang, Qiang Duan. <a href="https://ieeexplore.ieee.org/document/10980319">"Real-time Intelligent Healthcare Enabled by Federated Digital Twins with AoI Optimization."</a> *IEEE Network*, 2025. DOI: 10.1109/MNET.2025.3565977.
@@ -257,6 +255,8 @@ The on-device numbers in these papers come from hardware I built and maintain: t
 - **Beining Wu**, Jun Huang, Qiang Duan. <a href="https://link.springer.com/chapter/10.1007/978-981-96-8725-1_2">"FedTD3: An Accelerated Learning Approach for UAV Trajectory Planning."</a> *International Conference on Wireless Artificial Intelligent Computing Systems and Applications (WASA)*, Tokyo, Japan, June 2025.
 
 ### Preprints
+
+- **Beining Wu**, Zihao Ding, Jun Huang. <a href="https://arxiv.org/abs/2612.00510">"Self-Improving AI Agents on Heterogeneous Edge-Cloud Hardware: Fundamentals, Framework, and Case Study."</a> *arXiv preprint arXiv:2612.00510*, 2026.
 
 - **Beining Wu**, Zihao Ding, Jun Huang. <a href="https://arxiv.org/abs/2612.00500">"Policy-Drift-Aware Cognitive Scheduling of Self-Improving Agents for Shared Wi-Fi Networks."</a> *arXiv preprint arXiv:2612.00500*, 2026.
 

@@ -30,7 +30,7 @@ redirect_from:
 
 I am a third-year Ph.D. student in Computer Science at South Dakota State University. I build **on-device and agentic AI systems**: LLM-based agents that reason, remember, and adapt reliably under real-world constraints. My current research centers on **reinforcement learning for post-training and reasoning, agent memory and experience governance, and how data and rewards shape what a model actually learns**.
 
-My work has appeared in IEEE INFOCOM, IEEE ICDCS, NeurIPS TTCL, IEEE TMM, IEEE/ACM ToN, IEEE TMC, IEEE COMST, IEEE TNSE, and IEEE IoTJ, spanning LLM agents, on-device learning, and efficient edge intelligence. I also serve the community as a reviewer for ICLR, MLSys, NeurIPS, IEEE TNNLS, IEEE JSAC, IEEE TMC, IEEE TDSC, IEEE TWC, and others.
+My work has appeared in ICLR, IEEE INFOCOM, IEEE ICDCS, NeurIPS TTCL, IEEE TMM, IEEE/ACM ToN, IEEE TMC, IEEE COMST, IEEE TNSE, and IEEE IoTJ, spanning LLM agents, on-device learning, and efficient edge intelligence. I also serve the community as a reviewer for ICLR, MLSys, NeurIPS, IEEE TNNLS, IEEE JSAC, IEEE TMC, IEEE TDSC, IEEE TWC, and others.
 
 **Research Interests:** Agentic AI &amp; LLM Agents · Reinforcement Learning for Post-Training &amp; Reasoning · Agent Memory &amp; Experience Governance · Data-Centric ML &amp; Training Reliability · On-Device / Edge AI Systems
 
@@ -43,6 +43,7 @@ My work has appeared in IEEE INFOCOM, IEEE ICDCS, NeurIPS TTCL, IEEE TMM, IEEE/A
 
 <div class="scroll-panel" markdown="1" style="max-height: 360px;">
 
+- **December 2026**: 📝 Our paper "EASE: Federated Multimodal Unlearning via Entanglement-Aware Anchor Closure" was accepted by **ICLR 2027** (<a href="https://arxiv.org/abs/2605.00733">arXiv</a>).
 - **December 2026**: 📝 Our paper "Lifecycle-Aware Federated Continual Learning in Mobile Autonomous Systems" was accepted by the **IEEE Transactions on Mobile Computing** (<a href="https://arxiv.org/abs/2604.20745">arXiv</a>).
 - **December 2026**: 📝 Our paper "NETSTOP: Network-Aware Test-Time Scaling for LLM Reasoning at the Edge" was accepted by **IEEE INFOCOM 2027** (acceptance rate: 16.75%; <a href="https://arxiv.org/abs/2612.14117">arXiv</a>).
 - **December 2026**: 🤖 Released **TierFlow**, our work on keeping the policy that every low-bit edge tier executes close to the learner for **self-improving AI agents** on heterogeneous edge-cloud hardware, as a <a href="https://arxiv.org/abs/2612.00510">preprint on arXiv</a>.
@@ -269,6 +270,8 @@ The on-device numbers in these papers come from hardware I built and maintain: t
 
 ### Conference Papers
 
+- Zihao Ding, **Beining Wu**, Jun Huang. <a href="https://arxiv.org/abs/2605.00733">"EASE: Federated Multimodal Unlearning via Entanglement-Aware Anchor Closure."</a> *International Conference on Learning Representations (ICLR)*, 2027.
+
 - **Beining Wu**, Jun Huang, Liang Dong. <a href="https://arxiv.org/abs/2612.14117">"NETSTOP: Network-Aware Test-Time Scaling for LLM Reasoning at the Edge."</a> *IEEE International Conference on Computer Communications (INFOCOM)*, 2027. (Acceptance rate: 16.75%)
 
 - **Beining Wu**, Zihao Ding, Jun Huang, Yanxiao Zhao. <a href="https://arxiv.org/abs/2606.25115">"Forget to Improve: On-Device LLM-Agent Continual Learning via Budget-Curated Memory."</a> *IEEE International Performance, Computing, and Communications Conference (IPCCC)*, 2026.
@@ -296,8 +299,6 @@ The on-device numbers in these papers come from hardware I built and maintain: t
 - **Beining Wu**, Jun Huang, Yanxiao Zhao. <a href="https://arxiv.org/abs/2609.32130">"REBASE: Device-Cloud Experience Coherence for GUI Agents Across App Updates."</a> *arXiv preprint arXiv:2609.32130*, 2026.
 
 - **Beining Wu**, Jun Huang. <a href="https://arxiv.org/abs/2608.00303">"CrystalMem: Elastic Memory for Self-Evolving LLM Agents via Knowledge Crystallization."</a> *arXiv preprint arXiv:2608.00303*, 2026.
-
-- Zihao Ding, **Beining Wu**, Jun Huang. <a href="https://arxiv.org/abs/2605.00733">"EASE: Federated Multimodal Unlearning via Entanglement-Aware Anchor Closure."</a> *arXiv preprint arXiv:2605.00733*, 2026.
 
 - Zihao Ding, **Beining Wu**, Jun Huang, Shiwen Mao. <a href="https://arxiv.org/abs/2604.26105">"Application-Aware Twin-in-the-Loop Planning for Federated Split Learning over Wireless Edge Networks."</a> *arXiv preprint arXiv:2604.26105*, 2026.
 

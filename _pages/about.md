@@ -307,6 +307,7 @@ I serve as a reviewer for the following prestigious journals:
 - IEEE Transactions on Vehicular Technology (TVT)
 - IEEE Transactions on Cybernetics (TCYB)
 - IEEE Transactions on Network and Service Management (TNSM)
+- IEEE Transactions on Machine Learning in Communications and Networking (TMLCN)
 - IEEE Open Journal of Intelligent Transportation Systems (OJITS)
 - IEEE Internet of Things Journal (IoTJ)
 - IEEE Network Magazine

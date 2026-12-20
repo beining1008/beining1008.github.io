@@ -43,6 +43,7 @@ My work has appeared in ICLR, IEEE INFOCOM, IEEE ICDCS, NeurIPS TTCL, IEEE TMM, 
 
 <div class="scroll-panel" markdown="1" style="max-height: 360px;">
 
+- **December 2026**: 🏆 Our paper "RELIEF: Turning Missing Modalities into Training Acceleration for Federated Learning on Heterogeneous IoT Edge" was selected as the **Highlight Paper** of the **IEEE Internet of Things Journal** for January 2027.
 - **December 2026**: 📝 Our paper "EASE: Federated Multimodal Unlearning via Entanglement-Aware Anchor Closure" was accepted by **ICLR 2027** (<a href="https://arxiv.org/abs/2605.00733">arXiv</a>).
 - **December 2026**: 📝 Our paper "Lifecycle-Aware Federated Continual Learning in Mobile Autonomous Systems" was accepted by the **IEEE Transactions on Mobile Computing** (<a href="https://arxiv.org/abs/2604.20745">arXiv</a>).
 - **December 2026**: 📝 Our paper "NETSTOP: Network-Aware Test-Time Scaling for LLM Reasoning at the Edge" was accepted by **IEEE INFOCOM 2027** (acceptance rate: 16.75%; <a href="https://arxiv.org/abs/2612.14117">arXiv</a>).
@@ -219,6 +220,7 @@ The on-device numbers in these papers come from hardware I built and maintain: t
 - **Beining Wu**, Jun Huang. <a href="https://arxiv.org/abs/2604.20745">"Lifecycle-Aware Federated Continual Learning in Mobile Autonomous Systems."</a> *IEEE Transactions on Mobile Computing*, 2026.
 
 - **Beining Wu**, Zihao Ding, Jun Huang. <a href="https://ieeexplore.ieee.org/document/11659556">"RELIEF: Turning Missing Modalities into Training Acceleration for Federated Learning on Heterogeneous IoT Edge."</a> *IEEE Internet of Things Journal*, 2026. DOI: 10.1109/JIOT.2026.3725593.
+  - **IEEE IoTJ Highlight Paper (January 2027)**
 
 - **Beining Wu**, Jun Huang, Qiang Duan. <a href="https://ieeexplore.ieee.org/document/10980319">"Real-time Intelligent Healthcare Enabled by Federated Digital Twins with AoI Optimization."</a> *IEEE Network*, 2025. DOI: 10.1109/MNET.2025.3565977.
   - **ESI Highly Cited Paper (Top 1% in Computer Science)**
